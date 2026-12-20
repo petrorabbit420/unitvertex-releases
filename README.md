@@ -2,7 +2,7 @@
 
 A unit converter for Android, built for instrumentation and process work. It has the usual categories and a few tools made for the trade.
 
-**Download:** open the [latest release](../../releases/latest) and get the `UnitVertex-x.xx.apk` file.
+**Download:** open the [latest release](../../releases/latest) and get the `UnitVertexx.xx.apk` file.
 
 ## What it does
 
